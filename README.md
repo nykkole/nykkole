@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+* I'm currently participating in the Code for Compassion Bootcamp
+* ⚡ Fun fact: Bananas are berries in the botanical classification
+
 <!--
 **nykkole/nykkole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
